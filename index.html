@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Crème Society</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <link rel="stylesheet" href="index.css">
+        <script src="index.js" defer></script>
+    </head>
+    <header>
+        <div class="wrapper header-container">
+            <div class="logo-section">
+                <a href="index.html">
+                    <img src="logo2rebg.png" alt="Logo" class="nav-logo-img">
+                    <span class="logo-text">Crème Society</span>
+                </a>
+            </div>
+
+            <nav class="navbar">
+                <div class="nav-links">
+                    <a href="index.html"><i class="fa-solid fa-house"></i><span>Home</span></a>
+                    <a href="aboutus.html"><i class="fa-solid fa-circle-info"></i><span>About Us</span></a>
+                    <a href="products.html"><i class="fa-solid fa-cookie-bite"></i><span>Les Délices</span></a>
+                    <a href="bulletin.html"><i class="fa-solid fa-newspaper"></i><span>Bulletin</span></a>
+                    <a href="contactus.html"><i class="fa-solid fa-envelope"></i><span>Contact</span></a>
+                </div>
+
+                <div class="search-container">
+                    <form action="/search" method="GET">
+                        <input type="text" placeholder="Search treats..." name="search">
+                        <button type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
+                    </form>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <div id="preloader"></div>
+    <main class="main1">
+        <section class="video-banner">
+            <video class="bg-video" autoplay muted loop playsinline>
+                <source src="banner.mp4" type="video/mp4">
+            </video>
+
+    <!-- Content on top of video -->
+    <div class="banner-content">
+        <div class="intro">
+            <table>
+                <tr>
+                    <td>
+                        <img src="logo2.png" height="300">
+                    </td>
+                    <td>
+                        <h5><center>Welcome to:</center></h5>
+                        <h2><center>~ Crème Society ~</center></h2>
+                    </td>
+                    <td>
+                        <img src="logocs.png" height="300">
+                    </td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+</section>
+    <main class="main2">
+        <div class="welcomemess">
+            <table>
+                <tr>
+                    <td class="ceoimage">
+                        <img src="ceo1.png" height="300">
+                    </td>
+                    <td class="ceom">
+                        <h2>Welcome to Cream Society Dear Friends;</h2>
+                        Welcome, and thank you for being here.
+                        <br>
+                        At Crème Society, we believe desserts are more than just something sweet—they are moments of comfort, celebration, and connection. What began as a simple love for pastries has grown into a Society built on care, quality, and community.
+                        <br>
+                        Every pastry we create is made with intention, using quality ingredients and thoughtful techniques, because we believe you deserve desserts that feel special every time. Whether you are stopping by for a quick treat, celebrating a milestone, or simply enjoying a quiet moment, we are honored to be part of your experience.
+                        <br>
+                        On behalf of our entire team, thank you for choosing Crème Society. We are truly grateful to welcome you into our circle and look forward to sharing many sweet moments together.
+                        <br>
+                        Warm regards,
+                        <br>
+                        <br>
+                        <hr>
+                        <b>Gian Chuc</b>
+                        <br>
+                        <i>Founder and CEO of Crème Society</i>
+                    </td>
+                </tr>
+            </table>
+        </div>
+    </main>
+    <section id="game-section">
+        <div class="pastry-game-container">
+            <div class="game-header">
+                <h2>Pastry Dash</h2>
+                <div class="score-board">Sweetness: <span id="score">0</span></div>
+            </div>
+            
+            <canvas id="gameCanvas" width="400" height="360"></canvas>
+
+            <div class="controls-container">
+                <button class="ctrl-btn up" onclick="setDirection('UP')">▲</button>
+                <div class="middle-row">
+                    <button class="ctrl-btn left" onclick="setDirection('LEFT')">◀</button>
+                    <button class="ctrl-btn right" onclick="setDirection('RIGHT')">▶</button>
+                </div>
+                <button class="ctrl-btn down" onclick="setDirection('DOWN')">▼</button>
+            </div>
+            
+            <div class="game-footer">
+                <button id="resetBtn"> Restart </button>
+            </div>
+        </div>
+    </section>
+
+
+   <div class="mascot-container">
+        <div class="speech-bubble" id="speech-bubble">Hi! I'm Pastry! Click me! 🍰</div>
+        
+        <div class="mascot-wrapper" onclick="toggleChat()">
+            <img src="mascot1.png" alt="Mascot" id="mascot-img" class="mascot-idle">
+        </div>
+
+        <div class="chat-window" id="chat-window">
+            <div class="chat-header">
+                <span>Chat with Pastry</span>
+                <button class="close-btn" onclick="toggleChat()">×</button>
+            </div>
+            <div class="chat-logs" id="chat-logs">
+                <div class="bot-msg">Hello! Ask me anything about sweets or just say hi!</div>
+            </div>
+            <div class="chat-input-area">
+                <input type="text" id="user-input" placeholder="Type a message..." autocomplete="off">
+                <button id="send-btn" onclick="sendMessage()">Send</button>
+            </div>
+        </div>
+    </div>
+   
+ <footer class="creme-footer">
+  <div class="footer-container">
+
+
+    <div class="footer-brand">
+      <h3>Crème Society</h3>
+      <p>Refinement in every bite.</p>
+    </div>
+
+
+    <div class="footer-links">
+      <h4>The Society</h4>
+      <ul>
+        <li><a href="index.html">Society Home</a></li>
+        <li><a href="aboutus.html">About the Society</a></li>
+        <li><a href="products.html">The Crème Collection</a></li>
+        <li><a href="contactus.html">Connect with the Society</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Get in Touch</h4>
+      <p>📍 Find the Society</p>
+      <p>📞 +501 625-6645</p>
+      <p>📧 creamsociety@gmail.com</p>
+    </div>
+
+    <div class="footer-social">
+      <h4>Join the Circle</h4>
+      <a href="https://www.instagram.com/">Instagram</a><br>
+      <a href="https://www.tiktok.com/en/">TikTok</a><br>
+      <a href="https://www.facebook.com/">Facebook</a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 Crème Society. All rights reserved.</p>
+    <p>Crafted with care and love by the Society.</p>
+  </div>
+</footer>
+</html>

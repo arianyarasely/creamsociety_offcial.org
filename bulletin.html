@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Crème Society</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <link rel="stylesheet" href="bulletin.css">
+        <script src="bulletin.js" defer></script>
+    </head>
+    <header>
+      <div class="wrapper header-container">
+        <div class="logo-section">
+          <a href="index.html">
+              <img src="logo2rebg.png" alt="Logo" class="nav-logo-img">
+              <span class="logo-text">Crème Society</span>
+          </a>
+        </div>
+
+        <nav class="navbar">
+          <div class="nav-links">
+            <a href="index.html"><i class="fa-solid fa-house"></i><span>Home</span></a>
+            <a href="aboutus.html"><i class="fa-solid fa-circle-info"></i><span>About Us</span></a>
+            <a href="products.html"><i class="fa-solid fa-cookie-bite"></i><span>Les Délices</span></a>
+            <a href="bulletin.html"><i class="fa-solid fa-newspaper"></i><span>Bulletin</span></a>
+            <a href="contactus.html"><i class="fa-solid fa-envelope"></i><span>Contact</span></a>
+          </div>
+
+          <div class="search-container">
+            <form action="/search" method="GET">
+              <input type="text" placeholder="Search treats..." name="search">
+              <button type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </form>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <div id="preloader"></div>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+
+  <main class="calendar">
+    <div id="bakery-calendar-root">
+      <div class="calendar-outer-wrap">
+          <img src="https://img.icons8.com/color/150/cupcake.png" class="deco deco-tl" alt="cake">
+          <img src="https://img.icons8.com/color/150/strawberry-cheesecake.png" class="deco deco-br" alt="cake">
+
+          <div class="calendar-container">
+              <div class="calendar-header">
+                  <button id="prevMonth" class="nav-btn">« LAST</button>
+                  <div class="month-title">
+                      <h2 id="monthName">April</h2>
+                      <span id="yearName">2026</span>
+                  </div>
+                  <button id="nextMonth" class="nav-btn">NEXT »</button>
+              </div>
+
+              <div class="calendar-grid">
+                  <div class="day-label">SUNDAY</div>
+                  <div class="day-label">MONDAY</div>
+                  <div class="day-label">TUESDAY</div>
+                  <div class="day-label">WEDNESDAY</div>
+                  <div class="day-label">THURSDAY</div>
+                  <div class="day-label">FRIDAY</div>
+                  <div class="day-label">SATURDAY</div>
+                  <div id="calendarDays" class="days-inner-grid"></div>
+              </div>
+          </div>
+      </div>
+
+      <div id="eventModal" class="modal-overlay">
+          <div class="scrapbook-card">
+              <div class="washi-tape"></div>
+              <button class="close-modal">&times;</button>
+              <div id="modalImage" class="img-frame">
+                  </div>
+              <div class="card-text">
+                  <h3 id="modalTitle">Event Title</h3>
+                  <div class="card-divider"></div>
+                  <p id="modalDesc">Details go here...</p>
+              </div>
+          </div>
+      </div>
+    </div>
+  </main>
+
+
+
+<section class="comments-section">
+  <div id="society-guestbook-root">
+    <div class="guestbook-board">
+        
+        <div class="guestbook-header">
+            <div class="header-tape"></div>
+            <h1>Society Guestbook</h1>
+            <p>Leave a crumb of a thought...</p>
+        </div>
+
+        <div class="note-creator">
+            <div class="creator-paper">
+                <input type="text" id="userName" placeholder="Baker's Name..." maxlength="20">
+                <textarea id="commentText" placeholder="Write a sweet note..." rows="3"></textarea>
+                <div class="creator-footer">
+                    <div class="sticker-deco"></div>
+                    <button id="postComment">Pin it!</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="commentsList" class="notes-wall">
+            </div>
+    </div>
+  </div>  
+</section>
+
+
+<div class="mascot-container">
+  <div class="speech-bubble" id="speech-bubble">Hi! I'm Pastry! Click me! 🍰</div>
+        
+    <div class="mascot-wrapper" onclick="toggleChat()">
+      <img src="mascot1.png" alt="Mascot" id="mascot-img" class="mascot-idle">
+    </div>
+
+    <div class="chat-window" id="chat-window">
+      <div class="chat-header">
+        <span>Chat with Pastry</span>
+        <button class="close-btn" onclick="toggleChat()">×</button>
+      </div>
+      <div class="chat-logs" id="chat-logs">
+      <div class="bot-msg">Hello! Ask me anything about sweets or just say hi!</div>
+    </div>
+    <div class="chat-input-area">
+      <input type="text" id="user-input" placeholder="Type a message..." autocomplete="off">
+      <button id="send-btn" onclick="sendMessage()">Send</button>
+    </div>
+  </div>
+</div>
+
+
+
+<footer class="creme-footer">
+  <div class="footer-container">
+
+
+    <div class="footer-brand">
+      <h3>Crème Society</h3>
+      <p>Refinement in every bite.</p>
+    </div>
+
+
+    <div class="footer-links">
+      <h4>The Society</h4>
+      <ul>
+        <li><a href="index.html">Society Home</a></li>
+        <li><a href="aboutus.html">About the Society</a></li>
+        <li><a href="products.html">The Crème Collection</a></li>
+        <li><a href="contactus.html">Connect with the Society</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Get in Touch</h4>
+      <p>📍 Find the Society</p>
+      <p>📞 +501 625-6645</p>
+      <p>📧 creamsociety@gmail.com</p>
+    </div>
+
+    <div class="footer-social">
+      <h4>Join the Circle</h4>
+      <a href="https://www.instagram.com/">Instagram</a><br>
+      <a href="https://www.tiktok.com/en/">TikTok</a><br>
+      <a href="https://www.facebook.com/">Facebook</a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 Crème Society. All rights reserved.</p>
+    <p>Crafted with care and love by the Society.</p>
+  </div>
+</footer>
+</html>
+

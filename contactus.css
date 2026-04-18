@@ -1,0 +1,849 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredericka+the+Great&family=Libertinus+Keyboard&family=Momo+Signature&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fleur+De+Leah&family=Fredericka+the+Great&family=Libertinus+Keyboard&family=Momo+Signature&family=Yeseva+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fleur+De+Leah&family=Fredericka+the+Great&family=Libertinus+Keyboard&family=Momo+Signature&family=Oleo+Script+Swash+Caps:wght@400;700&family=Yeseva+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fleur+De+Leah&family=Fredericka+the+Great&family=Lexend:wght@100..900&family=Libertinus+Keyboard&family=Momo+Signature&family=Oleo+Script+Swash+Caps:wght@400;700&family=Yeseva+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fleur+De+Leah&family=Fredericka+the+Great&family=Lexend:wght@100..900&family=Libertinus+Keyboard&family=Momo+Signature&family=Oleo+Script+Swash+Caps:wght@400;700&family=Pacifico&family=Yeseva+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Fleur+De+Leah&family=Fredericka+the+Great&family=Lexend:wght@100..900&family=Libertinus+Keyboard&family=Momo+Signature&family=Oleo+Script+Swash+Caps:wght@400;700&family=Pacifico&family=Yeseva+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Cardo:ital,wght@0,400;0,700;1,400&family=Cookie&family=DM+Serif+Display:ital@0;1&family=DM+Serif+Text:ital@0;1&family=Dynalight&family=Fleur+De+Leah&family=Fredericka+the+Great&family=Lexend:wght@100..900&family=Libertinus+Keyboard&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&family=Mea+Culpa&family=Momo+Signature&family=Oleo+Script+Swash+Caps:wght@400;700&family=Pacifico&family=Unna:ital,wght@0,400;0,700;1,400;1,700&family=Yeseva+One&display=swap');
+
+
+*{
+    margin: auto;
+    padding: 0%;
+}
+.wrapper{
+    margin: auto;
+    width: 1000%;
+}
+
+header {
+    width: 100%;
+    height: 85px;
+    position: fixed;
+    top: 0;
+    background-color: rgb(134, 3, 22);
+    z-index: 1000; 
+    display: flex;
+    align-items: center;
+}
+
+.header-container {
+    width: 94%; 
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.logo-section a {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    gap: 12px; 
+}
+
+.nav-logo-img {
+    height: 55px; 
+    width: auto;
+}
+
+.logo-text {
+    color: rgb(250, 247, 247);
+    font-family: 'Pacifico', cursive;
+    font-size: 2rem;
+}
+
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 18px;
+}
+
+.nav-links a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: rgb(253, 253, 195);
+    font-family: 'Lexend', sans-serif;
+    font-size: 0.85rem;
+    position: relative;
+    transition: all 0.3s ease; 
+}
+
+
+.nav-links a:hover {
+    color: rgb(253, 242, 235);
+    transform: scale(1.1); 
+    text-shadow: 0px 0px 8px rgba(253, 242, 235, 0.5);
+}
+
+.nav-links a i {
+    font-size: 1.5rem;
+    margin-bottom: 2px;
+}
+
+
+.search-container form {
+    display: flex;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 25px;
+    padding: 3px 15px;
+    border: 1px solid rgba(253, 253, 195, 0.4);
+}
+
+.search-container input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    width: 200px;
+    font-size: 0.85rem;
+}
+
+.search-container button {
+    background: transparent;
+    border: none;
+    color: rgb(253, 253, 195);
+    cursor: pointer;
+}
+#preloader{
+    position: fixed;
+    width: 100vw;
+    height: 100vh;
+    background-image: url('logohb.gif');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: rgb(255, 254, 228);
+    z-index: 5000;
+}
+
+body{
+    background-image: url(backg10.jpg);
+}
+main{
+    padding-top: 115px;
+    padding-left: 45px;
+    padding-right: 45px;
+    padding-bottom: 45px;
+}
+
+:root {
+    --strawberry: #D64545;
+    --cream-pink: #FCE4E4;
+    --warm-beige: #F9F3E7;
+}
+
+.simple-contact-banner {
+    text-align: center;
+    padding: 40px 10px;
+    background-size: 10px 10px;
+}
+
+.contact-title {
+    font-family: 'Fredericka the Great', cursive;
+    font-size: 4rem; 
+    font-weight: 400;
+    color: #c60101;
+    position: relative;
+    display: inline-block;
+    transform: rotate(-1deg); 
+    text-shadow: 2px 2px 0px #fff, 8px 8px 0px rgba(0,0,0,0.05);
+}
+
+.message-bar {
+    max-width: 800px;
+    margin: 10px auto;
+    padding: 15px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+    border: 2px solid white;
+}
+
+.pink-bar {
+    background-color: var(--cream-pink);
+    color: var(--strawberry);
+}
+
+.beige-bar {
+    background-color: var(--warm-beige);
+    color: #5D4037;
+}
+
+.message-bar span {
+    font-family: 'Georgia', serif;
+    font-size: 1.5rem;
+    font-style: italic;
+}
+
+/* Interaction: Wiggle on hover */
+.message-bar:hover {
+    animation: wiggle 0.3s ease-in-out infinite;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+@keyframes wiggle {
+    0% { transform: rotate(0deg); }
+    25% { transform: rotate(1deg); }
+    50% { transform: rotate(0eg); }
+    75% { transform: rotate(-1deg); }
+    100% { transform: rotate(0deg); }
+}
+
+:root {
+    --classic-red: #D64545;
+    --soft-pink: #FCE4E4;
+    --vintage-beige: #F9F3E7;
+    --deep-brown: #5D4037; 
+}
+
+.bakery-contact-section {
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+}
+    
+
+.contact-card-wrapper {
+    width: 100%;
+    max-width: 450px;
+    background: var(--vintage-beige);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+    border: 8px solid white; /* Framed look */
+}
+
+.contact-header {
+    background-color: var(--soft-pink);
+    padding: 25px;
+    text-align: center;
+    border-bottom: 2px dashed var(--classic-red);
+}
+
+.vintage-title {
+    margin: 0;
+    font-family: 'Georgia', serif;
+    color: var(--classic-red);
+    font-size: 2.2rem;
+    font-style: italic;
+    text-shadow: 1px 1px white;
+}
+
+.contact-body {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.glass-link {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    text-decoration: none;
+    background: white;
+    border-radius: 12px;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    border: 1px solid transparent;
+}
+
+.glass-link:hover {
+    transform: scale(1.03);
+    background: var(--soft-pink);
+    border-color: var(--classic-red);
+}
+
+.icon-circle {
+    width: 45px;
+    height: 45px;
+    background: var(--classic-red);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 15px;
+    font-size: 1.2rem;
+}
+
+.link-text .label {
+    display: block;
+    font-size: 0.75rem;
+    color: #888;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.link-text .value {
+    display: block;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--deep-brown);
+}
+
+:root {
+    --classic-red: #D64545;
+    --soft-pink: #FCE4E4;
+    --vintage-beige: #F9F3E7;
+}
+
+.location-section {
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.location-container {
+    width: 100%;
+    max-width: 900px;
+    background: var(--vintage-beige);
+    border: 10px solid white;
+    border-radius: 30px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+    position: relative;
+    /* This ensures anything inside follows the 30px curves */
+    overflow: hidden; 
+}
+
+.location-header {
+    background-color: var(--soft-pink);
+    padding: 20px;
+    text-align: center;
+    border-bottom: 3px dashed var(--classic-red);
+}
+
+.vintage-title {
+    font-family: 'Georgia', serif;
+    color: var(--classic-red);
+    font-style: italic;
+    font-size: 2.5rem;
+    margin: 0;
+}
+
+.map-wrapper {
+    /* Set to 0 to ensure the iframe touches the white border perfectly */
+    padding: 0; 
+    width: 100%;
+    background: white;
+}
+
+iframe {
+    /* Key fix: display block removes the small gap at the bottom of iframes */
+    display: block; 
+    width: 100%;
+    /* Matching the bottom corners of the container */
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    border: none;
+}
+
+/* Mascot Styling */
+.mascot-container {
+    position: absolute;
+    bottom: -20px;
+    right: -30px;
+    width: 180px;
+    cursor: pointer;
+    z-index: 10;
+    transition: transform 0.3s ease;
+}
+
+.pastry-img {
+    width: 100%;
+    filter: drop-shadow(5px 5px 10px rgba(0,0,0,0.2));
+    animation: float 3s ease-in-out infinite;
+}
+
+.speech-bubble {
+    background: white;
+    padding: 10px 15px;
+    border-radius: 20px;
+    font-family: 'Arial', sans-serif;
+    font-size: 0.9rem;
+    color: var(--classic-red);
+    font-weight: bold;
+    position: absolute;
+    top: -50px;
+    right: 20px;
+    white-space: nowrap;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    border: 2px solid var(--soft-pink);
+}
+
+/* Animations */
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-15px); }
+    100% { transform: translateY(0px); }
+}
+
+@keyframes shake {
+    0% { transform: rotate(0deg); }
+    25% { transform: rotate(5deg); }
+    50% { transform: rotate(-5deg); }
+    75% { transform: rotate(5deg); }
+    100% { transform: rotate(0deg); }
+}
+
+
+
+
+.shake-animation {
+    animation: shake 0.4s ease-in-out !important;
+}
+
+
+.hours-container {
+    padding: 40px 40px;
+    display: flex;
+    justify-content: center;
+    font-family: 'Courier New', Courier, monospace; /* Original typewriter vibe */
+}
+
+.hours-ticket {
+    background: #fff;
+    width: 100%;
+    max-width: 450px;
+    padding: 40px;
+    position: relative;
+    border: 2px solid #a31d21;
+    box-shadow: 10px 10px 0px #a31d21; /* Retro offset shadow */
+}
+
+/* Red Gingham Accent */
+.hours-ticket::before {
+    content: "";
+    position: absolute;
+    top: -10px; left: -10px; right: -10px; bottom: -10px;
+    border: 4px dashed #ffffff;
+    pointer-events: none;
+    opacity: 0.3;
+}
+
+.ticket-header {
+    text-align: center;
+    border-bottom: 2px dashed #a31d21;
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+}
+
+.ticket-header h3 {
+    font-family: 'Georgia', serif;
+    color: #a31d21;
+    font-size: 2rem;
+    margin: 0;
+    text-transform: uppercase;
+}
+
+.subtitle {
+    font-size: 0.8rem;
+    color: #888;
+    letter-spacing: 2px;
+}
+
+/* The Grid Layout */
+.hours-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.day-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 0;
+}
+
+.day-stamp {
+    background: #a31d21;
+    color: white;
+    padding: 2px 10px;
+    font-weight: bold;
+    transform: rotate(-1deg); /* Slight tilt for originality */
+}
+
+.time-slot {
+    color: #a31d21;
+    font-weight: 600;
+}
+
+.sunday-special .time-slot {
+    font-style: italic;
+    color: #d32f2f;
+}
+
+/* Footer & Sticker */
+.ticket-footer {
+    margin-top: 40px;
+    text-align: center;
+    border-top: 1px solid #eee;
+    padding-top: 20px;
+}
+
+.barcode {
+    font-size: 1.2rem;
+    letter-spacing: -2px;
+    color: #333;
+}
+
+.heart-sticker {
+    position: absolute;
+    top: -15px;
+    right: -15px;
+    background: #a31d21;
+    color: white;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    transform: rotate(15deg);
+    box-shadow: 3px 3px 0px rgba(0,0,0,0.1);
+}
+
+.location{
+    padding-top: 90px;
+    padding-bottom: 20px;
+}
+.location h1{
+    font-family: 'Fredericka The Great';
+    font-weight: 500;
+    font-size: 40px;
+    color: rgb(245, 249, 245);
+    background-color: #b2c7a9;
+    padding: 10px;
+}
+.location iframe{
+    background-color: rgb(66, 119, 78);
+    padding: 10px;
+    border-radius: 20px;
+}
+.location iframe a:hover{
+    background-color: rgb(175, 228, 181);
+    color: rgb(30, 74, 36);
+    size: 100%;
+}
+
+:root {
+    --brand-red: #a31d21;
+    --paper-cream: #fffaf2;
+    --accent-blue: #a3c9d9;
+}
+
+.album-container {
+    padding: 45px 45px;
+    display: flex;
+    justify-content: center;
+}
+
+.album-sleeve {
+    width: 100%;
+    max-width: 500px;
+    background: rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    border-radius: 10px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+    position: relative;
+    padding-bottom: 40px;
+}
+
+/* Red Header Section */
+.album-header {
+    background: var(--brand-red);
+    color: #f7d794;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px 8px 0 0;
+}
+
+.header-top { font-size: 0.7rem; letter-spacing: 3px; margin-bottom: 5px; }
+.album-title { 
+    font-family: 'serif'; 
+    font-size: 3.5rem; 
+    margin: 0; 
+    font-style: italic;
+    line-height: 1;
+}
+
+/* Social Grid - Keeps text aligned with icons */
+.social-content {
+    padding: 40px 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.social-sticker {
+    background: white;
+    border-radius: 10px;
+    padding: 15px;
+    border: 1px solid #eee;
+    box-shadow: 5px 5px 0px rgba(0,0,0,0.02);
+    transition: transform 0.2s ease;
+    cursor: pointer;
+}
+
+/* Text alignment inside the stickers */
+.sticker-link {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    gap: 20px;
+}
+
+.sticker-img { width: 60px; height: 60px; object-fit: contain; }
+
+.sticker-meta {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.sticker-meta .num { font-family: 'Courier New'; color: var(--brand-red); font-weight: bold; }
+.sticker-meta .label { 
+    font-size: 1.4rem; 
+    font-family: 'Brush Script MT', cursive; 
+    color: #333; 
+}
+
+/* Decoration */
+.deco-apple {
+    position: absolute;
+    bottom: -20px;
+    left: -20px;
+    width: 100px;
+    transform: rotate(-15deg);
+    z-index: 5;
+}
+
+
+
+:root {
+    --cake-pink: #f7b1c1;
+    --cake-dark: #d68092;
+    --bg-white: rgba(255, 255, 255, 0.95);
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fff0f3;
+    margin: 0;
+}
+
+.mascot-container {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+/* Animations */
+@keyframes hover {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+@keyframes wave-action {
+    0% { transform: rotate(0deg); }
+    25% { transform: rotate(15deg) scale(1.1); }
+    75% { transform: rotate(-15deg) scale(1.1); }
+    100% { transform: rotate(0deg); }
+}
+
+.mascot-idle {
+    width: 160px;
+    cursor: pointer;
+    animation: hover 3s ease-in-out infinite;
+    transition: filter 0.3s;
+}
+
+.mascot-idle:hover {
+    filter: drop-shadow(0 0 10px var(--cake-pink));
+}
+
+.mascot-wave {
+    width: 160px;
+    animation: wave-action 0.5s ease-in-out 2;
+}
+
+/* Speech Bubble */
+.speech-bubble {
+    background: white;
+    border: 3px solid var(--cake-pink);
+    border-radius: 20px;
+    padding: 12px 18px;
+    margin-bottom: 15px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #555;
+    max-width: 220px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    position: relative;
+    animation: hover 3s ease-in-out infinite;
+}
+
+/* Chat Window Styling */
+.chat-window {
+    display: none; /* Controlled by JS */
+    width: 320px;
+    height: 450px;
+    background: var(--bg-white);
+    backdrop-filter: blur(10px);
+    border: 2px solid var(--cake-pink);
+    border-radius: 20px;
+    flex-direction: column;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+    margin-bottom: 20px;
+}
+
+.chat-header {
+    background: var(--cake-pink);
+    color: white;
+    padding: 15px;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.close-btn {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.chat-logs {
+    flex: 1;
+    padding: 15px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.bot-msg, .user-msg {
+    padding: 10px 14px;
+    border-radius: 18px;
+    font-size: 14px;
+    line-height: 1.4;
+    max-width: 85%;
+}
+
+.bot-msg { 
+    background: #f1f1f1; 
+    color: #333; 
+    align-self: flex-start; 
+    border-bottom-left-radius: 2px;
+}
+
+.user-msg { 
+    background: var(--cake-pink); 
+    color: white; 
+    align-self: flex-end; 
+    border-bottom-right-radius: 2px;
+}
+
+.chat-input-area {
+    display: flex;
+    padding: 15px;
+    background: #fff;
+    border-top: 1px solid #eee;
+}
+
+input {
+    flex: 1;
+    border: 1px solid #ddd;
+    padding: 10px;
+    border-radius: 25px;
+    outline: none;
+    padding-left: 15px;
+}
+
+#send-btn {
+    background: var(--cake-pink);
+    border: none;
+    color: white;
+    padding: 8px 15px;
+    margin-left: 8px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+#send-btn:hover {
+    background: var(--cake-dark);
+}
+
+
+.creme-footer {
+  background-color: #8a0a0a;
+  color: #fffdd2;
+  font-family: 'Playfair Display';
+  font-size: 18px;
+  font-weight: 700;
+  padding: 40px 20px 20px;
+}
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-brand h3 {
+  margin-bottom: 10px;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li {
+  margin-bottom: 8px;
+}
+
+.footer-links a,
+.footer-social a {
+  text-decoration: none;
+  color: #ffdcdb;
+  font-family: 'Playfair Display';
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.footer-links a:hover,
+.footer-social a:hover {
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 0.9em;
+  border-top: 1px solid #f5dfdf;
+  padding-top: 15px;
+}
+
